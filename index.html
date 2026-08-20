@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma surpresa para você ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: Georgia, serif;
+      background: #f7eee7; color: #4b2d2d;
+      display: flex; align-items: center; justify-content: center; padding: 24px;
+    }
+    .card { width: min(92vw, 700px); text-align: center; }
+    #intro { padding: 36px 22px; }
+    h1 { font-size: clamp(2rem, 8vw, 3.8rem); margin: 0 0 12px; }
+    p { font-size: 1.15rem; line-height: 1.6; }
+    button {
+      border: 0; border-radius: 999px; padding: 18px 28px; font-size: 1.1rem;
+      cursor: pointer; background: #8b4b5a; color: white; margin-top: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.15);
+    }
+    #surprise { display: none; }
+    .letter {
+      width: 100%; border-radius: 14px; box-shadow: 0 12px 30px rgba(0,0,0,.18);
+      display: block;
+    }
+    .music-note { margin: 18px 0; font-size: 1rem; }
+    .youtube-wrap {
+      width: 1px; height: 1px; overflow: hidden; position: fixed; left: -10px; top: -10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section id="intro">
+      <div style="font-size:4rem">❤️🎂✨</div>
+      <h1>Tem uma surpresa para você...</h1>
+      <p>Preparamos tudo com muito amor. ❤️</p>
+      <button id="open">Abrir minha surpresa ❤️</button>
+    </section>
+
+    <section id="surprise">
+      <h1>Feliz aniversário, irmã! ❤️</h1>
+      <p class="music-note">🎶 Uma música especial para acompanhar essa carta...</p>
+      <img class="letter" src="carta.png" alt="Carta de aniversário">
+    </section>
+
+    <div class="youtube-wrap">
+      <iframe id="music" width="1" height="1"
+        src="https://www.youtube.com/embed/FnGfgb_YNE8?enablejsapi=1"
+        title="Música surpresa" frameborder="0"
+        allow="autoplay; encrypted-media"></iframe>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('open').addEventListener('click', function () {
+      document.getElementById('intro').style.display = 'none';
+      document.getElementById('surprise').style.display = 'block';
+      const iframe = document.getElementById('music');
+      iframe.src = 'https://www.youtube.com/embed/FnGfgb_YNE8?autoplay=1&enablejsapi=1';
+    });
+  </script>
+</body>
+</html>
