@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+um<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -62,5 +62,16 @@
       iframe.src = 'https://www.youtube.com/embed/FnGfgb_YNE8?autoplay=1&enablejsapi=1';
     });
   </script>
+<audio id="musica" loop>
+  <source src="Rua Novo Horizonte, 523.m4a" type="audio/mp4">
+</audio>
+
+<script>
+const musica = document.getElementById("musica");
+
+document.addEventListener("click", function () {
+  musica.play();
+}, { once: true });
+</script>
 </body>
 </html>
